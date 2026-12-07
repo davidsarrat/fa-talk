@@ -1,0 +1,1 @@
+import{wt as e}from"./three.core-BWqOGJ2w.js";function t(t=0){let n=t,r=t;return{get value(){return r},set(e){return n=r=e,r},step(t,i){return n=e.damp(n,t,3,i),r=e.damp(r,n,3,i),Math.abs(r-t)<.001&&Math.abs(n-t)<.001&&(n=r=t),r}}}export{t};
