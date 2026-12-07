@@ -1,0 +1,17 @@
+
+.cover-copy[data-v-0e4346d4]:has(.cover-talk) { top: 50%; transform: translateY(-50%);
+}
+.cover-talk[data-v-0e4346d4] { font-size: 48px !important; line-height: 1.08 !important; letter-spacing: -.02em !important; max-width: 450px; text-wrap: balance;
+}
+.cover-copy:has(.cover-talk) .cover-subtitle[data-v-0e4346d4] { font-size: 15px; max-width: 450px; margin-top: 12px; color: var(--accent);
+}
+.cover-people[data-v-0e4346d4] { display: flex; flex-direction: column; gap: 5px; margin-top: 22px; color: var(--fg); white-space: nowrap;
+}
+.cover-author[data-v-0e4346d4] { font-size: 16px; font-weight: 600; letter-spacing: -.01em;
+}
+.cover-copy:has(.cover-talk) .cover-logos[data-v-0e4346d4] { position: static; margin-top: 26px; gap: 7px !important;
+}
+.cover-copy:has(.cover-talk) .cover-logos .logo-badge[data-v-0e4346d4] { height: 42px; padding: 0 8px;
+}
+.cover-copy:has(.cover-talk) .cover-logos .logo-badge img[data-v-0e4346d4] { max-height: 25px;
+}

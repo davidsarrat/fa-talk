@@ -1,0 +1,7 @@
+
+.africa-flight-poster[data-v-2290ed7a] { position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+}
+
+/* The closing composition deliberately has no slide counter. */
+html:has(.world-layer[data-world-shot="planeAfrica"]) .slide-counter { display:none;
+}

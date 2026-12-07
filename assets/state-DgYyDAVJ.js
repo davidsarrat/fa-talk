@@ -1,0 +1,1 @@
+import{_t as e,ft as t,g as n,lt as r}from"./modules/shiki-DItJl1Vm.js";import{n as i,r as a}from"./state-C7i-by9I.js";var o=t(null),s=n(()=>i.value),c=n(()=>a.value);function l(t){o.value=t,e(o)}r(!1),r(0),r(1);export{c as i,o as n,s as r,l as t};

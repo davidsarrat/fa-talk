@@ -1,0 +1,1 @@
+var e=`/fa-talk/assets/isglobal-BbF-Efte.png`;export{e as t};

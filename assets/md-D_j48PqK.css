@@ -1,0 +1,56 @@
+
+/* Reserving the final caption's second line keeps the coordinate planes still. */
+.dvrm-board[data-v-65848afe] { border: 1.5px solid var(--border); border-radius: var(--card-radius); background: #0a162b; overflow: hidden;
+}
+.dvrm-board header[data-v-65848afe] { display: grid; grid-template-columns: auto 1fr auto; gap: 16px; align-items: baseline; padding: 9px 20px; border-bottom: 1px solid rgba(var(--fg-rgb), .18); font: 600 20px var(--font-sans);
+}
+.dvrm-title-a[data-v-65848afe] { color: #7EFAFF;
+}
+.dvrm-title-b[data-v-65848afe] { color: #FF8AF0; text-align: right;
+}
+.dvrm-board header span[data-v-65848afe] { font: 500 16px/1.3 var(--font-sans); color: var(--muted); text-align: center;
+}
+.dvrm-scene[data-v-65848afe] { position: relative; height: 280px;
+}
+.dvrm-plane[data-v-65848afe] { position: absolute; width: 46%; top: 12px; transition: transform 1.8s cubic-bezier(.4, 0, .2, 1);
+}
+.dvrm-a[data-v-65848afe] { left: 2%;
+}
+.dvrm-b[data-v-65848afe] { right: 2%;
+}
+.is-overlaid .dvrm-a[data-v-65848afe] { transform: translateX(54.347826%);
+}
+.is-overlaid .dvrm-b[data-v-65848afe] { transform: translateX(-54.347826%);
+}
+.dvrm-b[data-v-65848afe] .dvr-axis, .dvrm-b[data-v-65848afe] .dvr-grid, .dvrm-b[data-v-65848afe] .dvr-curve { transition: opacity .35s ease;
+}
+.is-overlaid .dvrm-b[data-v-65848afe] .dvr-axis, .is-overlaid .dvrm-b[data-v-65848afe] .dvr-grid, .is-overlaid .dvrm-b[data-v-65848afe] .dvr-curve { opacity: 0; transition-delay: 1.8s;
+}
+.dvrm-b[data-v-65848afe] .dvr-axis-label, .dvrm-b[data-v-65848afe] .dvrm-shared .dvr-label { transition: opacity .3s ease .65s;
+}
+.is-overlaid .dvrm-b[data-v-65848afe] .dvr-axis-label, .is-overlaid .dvrm-b[data-v-65848afe] .dvrm-shared .dvr-label { opacity: 0; transition-delay: 0s;
+}
+.dvrm-plane[data-v-65848afe] .dvr-mark { transition: color .45s ease;
+}
+.is-overlaid .dvrm-plane[data-v-65848afe] .dvrm-shared { transition-delay: 1.9s;
+}
+.is-overlaid .dvrm-plane[data-v-65848afe] .dvrm-unshared { transition-delay: 2.5s;
+}
+.dvrm-plane[data-v-65848afe] .dvr-ring { animation: dvrm-glow-65848afe .8s ease both;
+}
+.dvrm-plane[data-v-65848afe] .dvrm-shared .dvr-ring { animation-delay: 1.9s;
+}
+.dvrm-plane[data-v-65848afe] .dvrm-unshared .dvr-ring { animation-delay: 2.5s;
+}
+@keyframes dvrm-glow-65848afe {
+0% { opacity: 0;
+}
+45% { opacity: 1; filter: brightness(1.4);
+}
+100% { opacity: 1; filter: brightness(1);
+}
+}
+.is-static .dvrm-plane[data-v-65848afe] { transition: none;
+}
+.is-static[data-v-65848afe] * { animation: none; transition: none;
+}

@@ -1,0 +1,30 @@
+
+.fa-lock-board[data-v-efd67216] { width: 100%; padding: 14px; border: 1.5px solid var(--border); border-radius: var(--card-radius); background: var(--surface);
+}
+.fa-lock-sites[data-v-efd67216] { display: grid; grid-template-columns: 1fr 1fr; gap: 30px;
+}
+.fa-lock-sites article[data-v-efd67216] { min-width: 0;
+}
+.fa-lock-sites header[data-v-efd67216] { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; color: var(--party);
+}
+.fa-lock-sites b[data-v-efd67216] { font-size: 22px;
+}
+.fa-lock-sites header span[data-v-efd67216] { font-size: 17px; white-space: nowrap;
+}
+.fa-key[data-v-efd67216] { display: inline-block; width: 19px; height: 19px; margin-right: 7px; vertical-align: -3px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round;
+}
+/* As large as the board allows: the view must reach B's first lock, far down the curve, so only size makes the curve readable. */
+.fa-lock-plot[data-v-efd67216] { height: 236px;
+}
+.fa-lock-plot[data-v-efd67216] svg { height: 100%; width: auto; margin: 0 auto;
+}
+.fa-lock-sites p[data-v-efd67216] { margin: 4px 0 8px; font-size: 18px; text-align: center; color: var(--fg);
+}
+.fa-lock-status[data-v-efd67216] { padding: 8px; text-align: center; border-top: 1px solid var(--border); font-size: 18px; color: var(--muted);
+}
+.fa-lock-match[data-v-efd67216] { color: var(--privacy);
+}
+.fa-lock-change-enter-active[data-v-efd67216], .fa-lock-change-leave-active[data-v-efd67216] { transition: opacity .22s ease;
+}
+.fa-lock-change-enter-from[data-v-efd67216], .fa-lock-change-leave-to[data-v-efd67216] { opacity: 0;
+}

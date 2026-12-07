@@ -1,0 +1,1 @@
+import{i as e,l as t,t as n}from"./state-C6h_rtKL.js";function r(r){let{session:i,index:a}=e;if(!n()||!i||!r.includes(i))return!1;let o=t(i).frames[a];return!!o?.busy&&/\b(?:ds\.[\w.]+|datashield\.(?:login|assign|aggregate)|recipe_execute)\s*\(/.test(o.expression?.text||``)}export{r as t};

@@ -1,0 +1,24 @@
+
+.om-glyph[data-v-5d0eb96d] { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+.om-layer { position: absolute; inset: 0; width: 1280px; height: 720px; transform-origin: 0 0; pointer-events: none; }
+.om-layer > svg { width: 100%; height: 100%; overflow: visible; }
+.om-layer text { fill: var(--fg); font-family: var(--font-sans); }
+.om-layer .om-heading { font-size: 25px; font-weight: 600; }
+.om-layer .om-label { font-size: 21px; font-weight: 500; }
+.om-layer .om-small { font-size: 17px; }
+.om-layer .om-mono { font-family: var(--font-mono); font-size: 19px; }
+.om-surface { fill: var(--surface); fill-opacity: .97; stroke: var(--border); stroke-width: 1.2; }
+.om-boundary { fill: var(--surface); fill-opacity: .94; stroke: var(--privacy); stroke-width: 1.4; }
+.om-route { fill: none; stroke: var(--updates); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.om-guide { fill: none; stroke: var(--border); stroke-width: 1.5; }
+.om-data { color: var(--data); }
+.om-local { color: var(--training); }
+.om-message { color: var(--updates); }
+.om-shared { color: var(--global); }
+.om-layer .om-data-text { fill: var(--data); }
+.om-layer .om-local-text { fill: var(--training); }
+.om-layer .om-shared-text { fill: var(--global); }
+.om-layer .om-muted { fill: var(--muted); }
+.om-layer a { pointer-events: auto; }
+.om-layer a:hover text { text-decoration: underline; }

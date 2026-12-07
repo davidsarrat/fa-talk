@@ -1,0 +1,6 @@
+
+/* SectionTitle owns the vignette and camera-gated entrance; the first click fades the whole chapter away. */
+.plane-africa-chapter-leave-active { transition: opacity .45s ease;
+}
+.plane-africa-chapter-leave-to { opacity: 0;
+}
