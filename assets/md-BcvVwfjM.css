@@ -1,7 +1,0 @@
-
-.om-molecular-card[data-v-a08187d5] { transition: transform 1.1s cubic-bezier(.45, 0, .2, 1);
-}
-@media (prefers-reduced-motion: reduce) {
-.om-molecular-card[data-v-a08187d5] { transition: none;
-}
-}
