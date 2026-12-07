@@ -1,0 +1,1 @@
+import{g as e}from"./modules/shiki-DItJl1Vm.js";import{lt as t}from"./index-B1_3CHYy.js";import"./client-DXmUq9a4.js";import{r as n}from"./state-C7i-by9I.js";function r(){let{$renderContext:r}=t();return e(()=>r.value!==`slide`||n.value)}export{r as t};
