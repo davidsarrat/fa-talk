@@ -1,0 +1,21 @@
+
+.fa-joint[data-v-4e3f2a1a] { width: 100%; text-align: center;
+}
+.fa-joint article[data-v-4e3f2a1a] { display: flex; flex-direction: column; gap: 6px; padding: 10px 24px; border: 1px solid var(--border); border-radius: var(--card-radius); background: var(--surface); font-size: 20px;
+}
+.fa-joint article span[data-v-4e3f2a1a], .fa-joint article small[data-v-4e3f2a1a] { font-size: 17px; color: var(--muted);
+}
+.fa-joint-inputs[data-v-4e3f2a1a] { display: grid; grid-template-columns: 1fr 1fr; gap: 40px;
+}
+.fa-joint-inputs article[data-v-4e3f2a1a] { color: var(--data);
+}
+.fa-joint-link[data-v-4e3f2a1a] { margin: 12px 0; font-size: 17px; color: var(--muted);
+}
+.fa-joint-compute[data-v-4e3f2a1a] { color: var(--accent);
+}
+.fa-joint-output[data-v-4e3f2a1a] { color: var(--privacy);
+}
+.fa-joint-output > span[data-v-4e3f2a1a] { display: block; margin: 10px 0; font-size: 17px;
+}
+.fa-joint-output article[data-v-4e3f2a1a] { border-color: var(--privacy);
+}

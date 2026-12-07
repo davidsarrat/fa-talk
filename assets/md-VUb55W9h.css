@@ -1,0 +1,28 @@
+
+/* Reserving the final caption's second line keeps the coordinate planes still. */
+.dvrm-board[data-v-26cd4fec] { border: 1.5px solid var(--border); border-radius: var(--card-radius); background: #0a162b; overflow: hidden;
+}
+.dvrm-board header[data-v-26cd4fec] { display: grid; grid-template-columns: auto 1fr auto; gap: 16px; align-items: baseline; padding: 9px 20px; border-bottom: 1px solid rgba(var(--fg-rgb), .18); font: 600 20px var(--font-sans);
+}
+.dvrm-title-a[data-v-26cd4fec] { color: #7EFAFF;
+}
+.dvrm-title-b[data-v-26cd4fec] { color: #FF8AF0; text-align: right;
+}
+.dvrm-board header span[data-v-26cd4fec] { font: 500 16px/1.3 var(--font-sans); color: var(--muted); text-align: center;
+}
+.dvrm-scene[data-v-26cd4fec] { position: relative; height: 280px;
+}
+.dvrm-plane[data-v-26cd4fec] { position: absolute; width: 46%; top: 12px;
+}
+.dvrm-a[data-v-26cd4fec] { left: 2%;
+}
+.dvrm-b[data-v-26cd4fec] { right: 2%;
+}
+.dvrm-b[data-v-26cd4fec] .dvr-axis, .dvrm-b[data-v-26cd4fec] .dvr-grid, .dvrm-b[data-v-26cd4fec] .dvr-curve, .dvrm-b[data-v-26cd4fec] .dvr-axis-label, .dvrm-b[data-v-26cd4fec] .dvrm-shared .dvr-label, .dvrm-b[data-v-26cd4fec] .dvrm-shared .dvr-dot, .dvrm-b[data-v-26cd4fec] .dvrm-shared .dvr-ring { opacity:calc(1 - var(--merge));
+}
+.dvrm-plane[data-v-26cd4fec] .dvr-mark { transition:none;
+}
+.dvrm-plane[data-v-26cd4fec] .dvr-ring { animation:none;
+}
+.is-static[data-v-26cd4fec] * { animation:none; transition:none;
+}
