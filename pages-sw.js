@@ -147,8 +147,13 @@ async function page(request) {
   const deck = url.pathname === ROOT || url.pathname === `${ROOT}index.html`
   const key = deck ? SCOPE : url.origin + url.pathname
   const version = deck ? liveVersion() : null
+  // Always checked with the server (a 304 costs nothing): GitHub Pages lets browsers keep a page for 10 minutes, so
+  // right after a deploy a plain fetch handed back the earlier build's page, and this build's cache then stored it
+  // (9 Dec 2026). A browser that refuses the option still gets the page as before.
+  let current = request
+  try { current = new Request(request, { cache: 'no-cache' }) } catch { /* the request as it came */ }
   try {
-    const response = await fetch(request)
+    const response = await fetch(current).catch(error => current === request ? Promise.reject(error) : fetch(request))
     const live = await version
     const cache = await caches.open(CACHE)
     if (live && live !== VERSION) await markStale(live)
