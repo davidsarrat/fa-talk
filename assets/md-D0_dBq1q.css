@@ -1,0 +1,95 @@
+
+.hap-layer[data-v-79b2bf7f] { position: absolute; inset: 0; width: 1280px; height: 720px; transform-origin: 0 0; pointer-events: none; color: var(--fg);
+}
+.hap-flow[data-v-79b2bf7f] { position: absolute; left: 64px; top: 152px; width: 1152px; display: flex; align-items: stretch; gap: 8px;
+}
+.hap-box[data-v-79b2bf7f] { flex: 1 1 0; min-width: 0; box-sizing: border-box; padding: 18px 20px 16px; background: rgba(10, 22, 43, .94); border: 1px solid var(--border);
+  border-top: 3px solid var(--hap-tone); border-radius: 12px; box-shadow: 0 12px 36px #0003; display: flex; flex-direction: column; gap: 8px;
+}
+.hap-data[data-v-79b2bf7f] { --hap-tone: var(--data);
+}
+.hap-job[data-v-79b2bf7f] { --hap-tone: var(--training); flex-grow: 1.18;
+}
+.hap-table[data-v-79b2bf7f] { --hap-tone: var(--data);
+}
+.hap-result[data-v-79b2bf7f] { --hap-tone: var(--privacy);
+}
+.hap-kind[data-v-79b2bf7f] { font: 600 15px/1.2 var(--font-sans); color: var(--hap-tone); letter-spacing: .01em;
+}
+.hap-box h3[data-v-79b2bf7f] { margin: 0; font: 600 23px/1.2 var(--font-sans); color: var(--fg);
+}
+.hap-box p[data-v-79b2bf7f] { margin: auto 0 0; font: 400 16px/1.35 var(--font-sans); color: var(--muted);
+}
+.hap-fastq[data-v-79b2bf7f] { display: flex; flex-direction: column; gap: 2px; margin-top: 4px; padding: 10px 12px; border-radius: 8px; background: #081322; border: 1px solid #45617c;
+  font: 400 14px/1.35 var(--font-mono); color: #cfe0ee; white-space: nowrap; overflow: hidden;
+}
+.hap-fastq span[data-v-79b2bf7f]:nth-child(2) { color: var(--data);
+}
+.hap-engine[data-v-79b2bf7f] { display: flex; align-items: center; gap: 9px; margin-top: 4px;
+}
+.hap-engine b[data-v-79b2bf7f] { font: 700 19px var(--font-sans);
+}
+.hap-engine span[data-v-79b2bf7f] { font: 400 17px var(--font-sans); color: var(--muted);
+}
+.hap-logo[data-v-79b2bf7f] { display: inline-block; width: 30px; height: 30px; padding: 4px; box-sizing: border-box; border-radius: 7px; background: #f4f8fc; flex: none;
+}
+.hap-logo[data-v-79b2bf7f] svg { width: 100%; height: 100%; display: block;
+}
+.hap-state[data-v-79b2bf7f] { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px 4px 8px; border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--privacy) 55%, transparent); background: color-mix(in srgb, var(--privacy) 12%, transparent);
+  font: 500 15px var(--font-mono); color: var(--privacy); text-transform: uppercase;
+}
+.hap-state svg[data-v-79b2bf7f] { width: 16px; height: 16px; fill: none; stroke: var(--privacy); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+.hap-grid[data-v-79b2bf7f] { width: 100%; height: auto; margin-top: 4px;
+}
+.hap-wild[data-v-79b2bf7f] { fill: #1d3248;
+}
+.hap-mixed[data-v-79b2bf7f] { fill: #9a7c4c;
+}
+.hap-mutant[data-v-79b2bf7f] { fill: var(--data);
+}
+.hap-result ul[data-v-79b2bf7f] { margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px;
+}
+.hap-result li[data-v-79b2bf7f] { position: relative; padding-left: 18px; font: 500 18px/1.3 var(--font-sans); color: var(--fg);
+}
+.hap-result li[data-v-79b2bf7f]::before { content: ''; position: absolute; left: 0; top: .5em; width: 8px; height: 8px; border-radius: 50%; background: var(--privacy);
+}
+.hap-arrow[data-v-79b2bf7f] { flex: none; width: 34px; align-self: center; height: 20px;
+}
+.hap-arrow path[data-v-79b2bf7f] { fill: none; stroke: #a5c4d7; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round;
+}
+.hap-arrow-out path[data-v-79b2bf7f] { stroke: var(--privacy);
+}
+.hap-tools[data-v-79b2bf7f] { position: absolute; left: 64px; top: 434px; width: 1152px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 16px;
+  padding: 14px 20px; border-radius: 12px; background: rgba(10, 22, 43, .9); border: 1px solid var(--border);
+}
+.hap-tools-label[data-v-79b2bf7f] { font: 600 18px var(--font-sans); color: var(--accent); margin-right: 6px;
+}
+.hap-tool[data-v-79b2bf7f] { display: inline-flex; align-items: center; gap: 8px; font: 600 17px var(--font-sans); color: var(--fg); white-space: nowrap;
+}
+.hap-tool .hap-logo[data-v-79b2bf7f] { width: 26px; height: 26px; padding: 3px;
+}
+.hap-gap[data-v-79b2bf7f] { width: 1px; height: 26px; background: var(--border);
+}
+.hap-ecosystem[data-v-79b2bf7f] { top: 504px; gap: 0; justify-content: space-between; padding: 12px 24px;
+}
+.hap-ecosystem .hap-tools-label[data-v-79b2bf7f] { margin-right: 10px;
+}
+.hap-eco[data-v-79b2bf7f] { display: flex; flex-direction: column; gap: 2px; padding-left: 18px; border-left: 1px solid var(--border);
+}
+.hap-eco b[data-v-79b2bf7f] { font: 600 17px var(--font-sans); color: var(--fg); white-space: nowrap;
+}
+.hap-eco span[data-v-79b2bf7f] { font: 400 15px var(--font-sans); color: var(--muted); white-space: nowrap;
+}
+/* Reading order: data, job, table, result, then the tools. Overview, print and the static deck show it at once. */
+.hap-box[data-v-79b2bf7f], .hap-arrow[data-v-79b2bf7f], .hap-tools[data-v-79b2bf7f] { animation: hap-in-79b2bf7f .5s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--i) * 140ms + 250ms);
+}
+@keyframes hap-in-79b2bf7f {
+from { opacity: 0; transform: translateY(12px);
+}
+to { opacity: 1; transform: none;
+}
+}
+.hap-flat .hap-box[data-v-79b2bf7f], .hap-flat .hap-arrow[data-v-79b2bf7f], .hap-flat .hap-tools[data-v-79b2bf7f] { animation: none;
+}
