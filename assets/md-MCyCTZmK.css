@@ -1,0 +1,28 @@
+
+.om-analyses .om-analysis-body { opacity: 0; transform: translateY(18px); transition: opacity .45s ease, transform .55s cubic-bezier(.2, .8, .2, 1);
+}
+.om-analyses .om-analysis-shown .om-analysis-body { opacity: 1; transform: none;
+}
+.om-analyses .om-analysis-point { fill: #5F7894; opacity: 0; transform: scale(.2); transition: opacity .35s ease, transform .45s cubic-bezier(.2, .9, .3, 1.25);
+}
+.om-analyses .om-analysis-shown .om-analysis-point { opacity: .85; transform: none;
+}
+.om-analyses .om-analysis-variants .om-point-odd, .om-analyses .om-analysis-methylation .om-point-odd { fill: #7D93AD;
+}
+.om-analyses .om-analysis-variants .om-point-lit { fill: var(--data);
+}
+.om-analyses .om-analysis-methylation .om-point-lit { fill: var(--privacy);
+}
+.om-analyses .om-point-up { fill: var(--data);
+}
+.om-analyses .om-point-down { fill: var(--privacy);
+}
+.om-analyses .om-analysis-shown .om-point-lit, .om-analyses .om-analysis-shown .om-point-up, .om-analyses .om-analysis-shown .om-point-down { opacity: 1;
+}
+.om-analyses .om-analysis-threshold { stroke: var(--border); stroke-width: 1.4; stroke-dasharray: 5 6;
+}
+.om-analyses .om-analysis-tools { fill: var(--muted);
+}
+/* Overview, print and the static deck: everything at once, no motion. */
+.om-analyses-flat .om-analysis-body, .om-analyses-flat .om-analysis-point { transition: none !important;
+}
